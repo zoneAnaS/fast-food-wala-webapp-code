@@ -1,0 +1,72 @@
+.top-pick-container {
+  width: 90%;
+  margin: auto;
+  border-radius: 10px;
+  padding: 20px;
+}
+.heading-text {
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.card-section {
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.card {
+  width: 250px;
+  padding: 20px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid #f28300;
+  .img-container {
+    width: 200px;
+    height: 200px;
+    border: 2px solid #f28300;
+    border-radius: 32% 68% 57% 43% / 49% 46% 54% 51%;
+    overflow: hidden;
+    margin-bottom: 20px;
+  }
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dish-name-text {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.menu-button {
+  align-self: flex-end;
+  background-color: #0b0802 !important;
+  border: 1px solid #f28300;
+  border-radius: 5px !important;
+  mat-icon {
+    color: #f28300;
+  }
+}
+@media (max-width: 900px) {
+  .card-container {
+    flex-direction: column-reverse;
+  }
+}
+
+@media (max-width: 500px) {
+  .card-container {
+    flex-direction: column-reverse;
+  }
+  .menu-button {
+    align-self: flex-start;
+  }
+}
