@@ -1,9 +1,8 @@
 /* You can add global styles to this file, and also import other style files */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
 
 html,
 body {
@@ -18,4 +17,27 @@ body {
   * {
     color: rgb(222, 222, 222);
   }
+}
+
+/* Scrollbar track */
+::-webkit-scrollbar {
+  width: 5px !important; /* For vertical scrollbar */
+  height: 5px !important;
+}
+
+/* Scrollbar thumb */
+::-webkit-scrollbar-thumb {
+  background: #f28300; /* Thumb color */
+  border-radius: 2.5px; /* Rounded corners */
+}
+
+/* Scrollbar thumb on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #a45802; /* Darker shade on hover */
+}
+
+/* Scrollbar track (background) */
+::-webkit-scrollbar-track {
+  background: #0b0802; /* Track color */
+  border-radius: 5px;
 }

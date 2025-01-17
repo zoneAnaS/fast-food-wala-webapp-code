@@ -1,0 +1,15 @@
+<div class="dialogue-continer">
+  <p class="text-center head">Ingredients</p>
+  <ul>
+    <li *ngFor="let ing of data">{{ ing }}</li>
+  </ul>
+  <p class="text-right mt-[20px]">
+    <button
+      (click)="close()"
+      class="flex justify-center items-center"
+      mat-raised-button
+    >
+      close
+    </button>
+  </p>
+</div>

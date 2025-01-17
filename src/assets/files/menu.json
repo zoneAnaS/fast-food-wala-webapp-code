@@ -1,0 +1,2650 @@
+[
+  {
+    "name": "Red Onion Cheese",
+    "image": "https://i.ibb.co/GHfwYRY/pizza-top.jpg",
+    "category": "veg",
+    "subcategory": "Solo Pizza",
+    "prices": [{ "type": "default", "price": 129 }],
+    "info": ""
+  },
+  {
+    "name": "Tomato Cheese",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Solo Pizza",
+    "prices": [{ "type": "default", "price": 129 }],
+    "info": ""
+  },
+  {
+    "name": "Capsicum Cheese",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Solo Pizza",
+    "prices": [{ "type": "default", "price": 129 }],
+    "info": ""
+  },
+  {
+    "name": "Sweet Corn Cheese",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Solo Pizza",
+    "prices": [{ "type": "default", "price": 129 }],
+    "info": ""
+  },
+  {
+    "name": "Olives Cheese",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Solo Pizza",
+    "prices": [{ "type": "default", "price": 129 }],
+    "info": ""
+  },
+  {
+    "name": "Red Onion Chicken Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Solo Pizza",
+    "prices": [{ "type": "default", "price": 139 }],
+    "info": ""
+  },
+  {
+    "name": "Tomato Chicken Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Solo Pizza",
+    "prices": [{ "type": "default", "price": 139 }],
+    "info": ""
+  },
+  {
+    "name": "Capsicum Chicken Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Solo Pizza",
+    "prices": [{ "type": "default", "price": 139 }],
+    "info": ""
+  },
+  {
+    "name": "Sweet Corn Chicken Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Solo Pizza",
+    "prices": [{ "type": "default", "price": 139 }],
+    "info": ""
+  },
+  {
+    "name": "Olives Chicken Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Solo Pizza",
+    "prices": [{ "type": "default", "price": 139 }],
+    "info": ""
+  },
+  {
+    "name": "Regular Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Classic Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 149 },
+      { "type": "M(12\")", "price": 298 },
+      { "type": "L(16\")", "price": 399 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Onion, Capsicum, Sweetcorn, Regular Chicken"
+  },
+  {
+    "name": "Peri Peri Chicken Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Classic Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 249 },
+      { "type": "M(12\")", "price": 355 },
+      { "type": "L(16\")", "price": 475 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Onion, Red Paprika, Peri Peri Chicken drizzled with Herb Oil"
+  },
+  {
+    "name": "Fiery Chicken Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Classic Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 199 },
+      { "type": "M(12\")", "price": 379 },
+      { "type": "L(16\")", "price": 485 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Onion, Capsicum, Red Paprika, Fiery Chicken drizzled with Herb Oil"
+  },
+  {
+    "name": "Tandoori Tikka Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Classic Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 269 },
+      { "type": "M(12\")", "price": 365 },
+      { "type": "L(16\")", "price": 495 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Onion, Tomato, Capsicum, Tandoori Chicken drizzled with Herb Oil"
+  },
+  {
+    "name": "BBQ Chicken Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Premium Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 249 },
+      { "type": "M(12\")", "price": 399 },
+      { "type": "L(16\")", "price": 535 }
+    ],
+    "info": "FFW Special BBQ Sauce, Mozzarella, Onion, Capsicum, BBQ Chicken Drizzled with Herb Oil"
+  },
+  {
+    "name": "Mushroom Chicken Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Premium Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 279 },
+      { "type": "M(12\")", "price": 385 },
+      { "type": "L(16\")", "price": 565 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Onion, Capsicum, Sweet Corn, Mushroom, Chicken drizzled with Herb Oil"
+  },
+  {
+    "name": "Malai Tikka Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Premium Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 289 },
+      { "type": "M(12\")", "price": 420 },
+      { "type": "L(16\")", "price": 585 }
+    ],
+    "info": "FFW Special Malai Sauce, Mozzarella, Sweet Corn, Olives, Capsicum, Malai Chicken drizzled with Herb Oil"
+  },
+  {
+    "name": "Chicken Tikka Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Premium Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 295 },
+      { "type": "M(12\")", "price": 445 },
+      { "type": "L(16\")", "price": 599 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Onion, Tomato, Tikka Chicken drizzled with Herb Oil"
+  },
+  {
+    "name": "Exotic Chicken Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Legend Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 309 },
+      { "type": "M(12\")", "price": 469 },
+      { "type": "L(16\")", "price": 619 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Capsicum, Olives, Red Paprika, Jalapeno slice, Fiery chicken drizzled with herb oil"
+  },
+  {
+    "name": "Chicken Minced Pizza (Keema)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Legend Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 329 },
+      { "type": "M(12\")", "price": 479 },
+      { "type": "L(16\")", "price": 645 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Onion, Capsicum, Chicken Keema drizzled with Herb Oil"
+  },
+  {
+    "name": "Chicken Supreme Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Legend Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 356 },
+      { "type": "M(12\")", "price": 489 },
+      { "type": "L(16\")", "price": 689 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Chicken Malai Tikka, BBQ Chicken"
+  },
+  {
+    "name": "Chicken Farm House Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Legend Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 375 },
+      { "type": "M(12\")", "price": 495 },
+      { "type": "L(16\")", "price": 729 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Onion, Capsicum, Red Paprika, Sweet Corn, Olives, Broccoli, Chicken drizzled with Herb Oil"
+  },
+  {
+    "name": "FFW Secret Overloaded Pizza",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Legend Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 399 },
+      { "type": "M(12\")", "price": 595 },
+      { "type": "L(16\")", "price": 786 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Fiery Chicken, Chicken Tikka, Peri Peri Chicken, Tandoori Chicken drizzled with Herb Oil"
+  },
+  {
+    "name": "Margherita Pizza",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Classic Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 139 },
+      { "type": "M(12\")", "price": 249 },
+      { "type": "L(16\")", "price": 389 }
+    ],
+    "info": "FFW Special Pizza Sauce, Mozzarella Cheese, Fresh Basil drizzled with Herb Oil"
+  },
+  {
+    "name": "Masala Margherita Pizza",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Classic Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 159 },
+      { "type": "M(12\")", "price": 269 },
+      { "type": "L(16\")", "price": 399 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Cheese, Hot Peppers, Fresh Basil drizzled with Chilly Oil"
+  },
+  {
+    "name": "Simply Veg. Pizza",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Classic Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 169 },
+      { "type": "M(12\")", "price": 289 },
+      { "type": "L(16\")", "price": 420 }
+    ],
+    "info": "Onion, Capsicum, Sweet Corn, drizzled with Herb Oil"
+  },
+  {
+    "name": "Peri Peri Paneer Pizza",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Classic Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 179 },
+      { "type": "M(12\")", "price": 299 },
+      { "type": "L(16\")", "price": 439 }
+    ],
+    "info": "FFW Special Sauce, Onion, Tomato, Red Paprika, Peri Peri Paneer, drizzled with Herb Oil"
+  },
+  {
+    "name": "Tandoori Paneer Pizza",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Premium Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 195 },
+      { "type": "M(12\")", "price": 349 },
+      { "type": "L(16\")", "price": 450 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Tandoori Paneer, Onion, Tomato, Capsicum, drizzled with Herb Oil"
+  },
+  {
+    "name": "Veggie Mushroom Pizza",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Premium Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 209 },
+      { "type": "M(12\")", "price": 379 },
+      { "type": "L(16\")", "price": 480 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Onion, Capsicum, Sweet Corn, Mushroom, drizzled with Herb Oil"
+  },
+  {
+    "name": "Makhni Paneer Pizza",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Premium Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 229 },
+      { "type": "M(12\")", "price": 399 },
+      { "type": "L(16\")", "price": 499 }
+    ],
+    "info": "FFW Special Sauce, Onion, Capsicum, Red Paprika, Makhni Paneer, drizzled with Herb Oil"
+  },
+  {
+    "name": "Paneer Tikka Pizza",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Premium Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 249 },
+      { "type": "M(12\")", "price": 399 },
+      { "type": "L(16\")", "price": 499 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Paneer Tikka, Onion, Tomato, Capsicum, Red Paprika, drizzled with Herb Oil"
+  },
+  {
+    "name": "Veg. Exotic Pizza",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Legend Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 269 },
+      { "type": "M(12\")", "price": 419 },
+      { "type": "L(16\")", "price": 525 }
+    ],
+    "info": "FFW Special Sauce, Capsicum, Olives, Red Peprica, Jalapeno, drizzled with Herb Oil"
+  },
+  {
+    "name": "Malai Paneer",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Legend Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 279 },
+      { "type": "M(12\")", "price": 429 },
+      { "type": "L(16\")", "price": 549 }
+    ],
+    "info": "FFW Special Malai Sauce, Mozzarella Cheese, Malai Paneer, Capsicum, Sweet Corn, Olives, drizzled with Herb Oil"
+  },
+  {
+    "name": "Veg. Farm House Pizza",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Legend Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 299 },
+      { "type": "M(12\")", "price": 479 },
+      { "type": "L(16\")", "price": 585 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Onion, Capsicum, Red Paprika, Sweet Corn, Olives, Paneer, Broccoli, drizzled with Herb Oil"
+  },
+  {
+    "name": "FFW Secret Overloaded Pizza",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Legend Pizza",
+    "prices": [
+      { "type": "S(8\")", "price": 349 },
+      { "type": "M(12\")", "price": 489 },
+      { "type": "L(16\")", "price": 599 }
+    ],
+    "info": "FFW Special Sauce, Mozzarella, Paneer, Mushroom, Onion, Tomato, Capsicum, Sweet Corn, Olives, Red Peprica, Jalapeno, Broccoli, drizzled with Herb Oil"
+  },
+  {
+    "name": "French Fries",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Appetizer",
+    "prices": [
+      { "type": "S", "price": 59 },
+      { "type": "M", "price": 79 },
+      { "type": "L", "price": 99 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Peri Peri Fries",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Appetizer",
+    "prices": [
+      { "type": "S", "price": 79 },
+      { "type": "M", "price": 99 },
+      { "type": "L", "price": 119 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Cheesy Fries",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "L", "price": 119 }],
+    "info": ""
+  },
+  {
+    "name": "Peri Peri Cheesy Fries",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "L", "price": 129 }],
+    "info": ""
+  },
+  {
+    "name": "BBQ Cheesy Fries",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "L", "price": 129 }],
+    "info": ""
+  },
+  {
+    "name": "Mexican Cheesy Fries",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "L", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Garlic Bread Cheese",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "L", "price": 119 }],
+    "info": ""
+  },
+  {
+    "name": "Garlic Bread Spicy Supreme",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "L", "price": 129 }],
+    "info": ""
+  },
+  {
+    "name": "Garlic Bread Chilly Cheese",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "L", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Garlic Bread Paneer Tikka",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "L", "price": 159 }],
+    "info": ""
+  },
+  {
+    "name": "Veg. Stuff Pocket",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "L", "price": 130 }],
+    "info": ""
+  },
+  {
+    "name": "Garlic Bread Cheese Stick",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "L", "price": 120 }],
+    "info": ""
+  },
+  {
+    "name": "Crispy Chicken Popcorn",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [
+      { "type": "10 pcs.", "price": 119 },
+      { "type": "15 pcs.", "price": 159 },
+      { "type": "20 pcs.", "price": 219 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Peri Peri Popcorn",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [
+      { "type": "10 pcs.", "price": 129 },
+      { "type": "15 pcs.", "price": 169 },
+      { "type": "20 pcs.", "price": 219 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Italian Popcorn",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "10 pcs.", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Cheese French Fries",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "10 pcs.", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Cheesy Popcorn",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "10 pcs.", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "BBQ Cheese Popcorn",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "10 pcs.", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Crispy Chicken Wings",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [
+      { "type": "4 pcs.", "price": 139 },
+      { "type": "8 pcs.", "price": 219 },
+      { "type": "12 pcs.", "price": 319 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "BBQ Wings",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [
+      { "type": "4 pcs.", "price": 149 },
+      { "type": "8 pcs.", "price": 239 },
+      { "type": "12 pcs.", "price": 349 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Cheese Wings",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [
+      { "type": "4 pcs.", "price": 159 },
+      { "type": "8 pcs.", "price": 249 },
+      { "type": "12 pcs.", "price": 359 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Baked Fiery Wings",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [
+      { "type": "6 pcs.", "price": 219 },
+      { "type": "12 pcs.", "price": 399 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Strips",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [
+      { "type": "3 pcs.", "price": 119 },
+      { "type": "6 pcs.", "price": 219 },
+      { "type": "12 pcs.", "price": 419 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Cheese Ball",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [
+      { "type": "6 pcs.", "price": 99 },
+      { "type": "10 pcs.", "price": 149 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Nuggets",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [
+      { "type": "6 pcs.", "price": 99 },
+      { "type": "10 pcs.", "price": 149 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Stuff",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "default", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Garlic Bread Peri Peri Chicken",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "default", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Garlic Bread Chicken Tikka",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "default", "price": 159 }],
+    "info": ""
+  },
+  {
+    "name": "Garlic Bread Minced (Keema)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Appetizer",
+    "prices": [{ "type": "default", "price": 179 }],
+    "info": ""
+  },
+  {
+    "name": "Fish Finger",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fish Appetizer (Sea Food)",
+    "prices": [
+      { "type": "6 pcs.", "price": 149 },
+      { "type": "12 pcs.", "price": 299 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Fish Popcorn",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fish Appetizer (Sea Food)",
+    "prices": [
+      { "type": "10 pcs.", "price": 99 },
+      { "type": "20 pcs.", "price": 179 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Mayo Chicken Sandwich",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Sandwich",
+    "prices": [{ "type": "default", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Tikka Chicken Sandwich",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Sandwich",
+    "prices": [{ "type": "default", "price": 169 }],
+    "info": ""
+  },
+  {
+    "name": "Malai Chicken Sandwich",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Sandwich",
+    "prices": [{ "type": "default", "price": 169 }],
+    "info": ""
+  },
+  {
+    "name": "Garden Chicken Sandwich",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Sandwich",
+    "prices": [{ "type": "default", "price": 169 }],
+    "info": ""
+  },
+  {
+    "name": "FFW Secret Overloaded Sandwich",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Sandwich",
+    "prices": [{ "type": "default", "price": 179 }],
+    "info": ""
+  },
+  {
+    "name": "Mayo Sandwich",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Sandwich",
+    "prices": [{ "type": "default", "price": 119 }],
+    "info": ""
+  },
+  {
+    "name": "Makhni Paneer Sandwich",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Sandwich",
+    "prices": [{ "type": "default", "price": 169 }],
+    "info": ""
+  },
+  {
+    "name": "Malai Paneer Sandwich",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Sandwich",
+    "prices": [{ "type": "default", "price": 169 }],
+    "info": ""
+  },
+  {
+    "name": "Garden Cheese Sandwich",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Sandwich",
+    "prices": [{ "type": "default", "price": 169 }],
+    "info": ""
+  },
+  {
+    "name": "Mexican Cheese Sandwich",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Sandwich",
+    "prices": [{ "type": "default", "price": 169 }],
+    "info": ""
+  },
+  {
+    "name": "Mushroom Cheese Sandwich",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Sandwich",
+    "prices": [{ "type": "default", "price": 169 }],
+    "info": ""
+  },
+  {
+    "name": "FFW Secret Overloaded Sandwich",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Sandwich",
+    "prices": [{ "type": "default", "price": 179 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Pizza Burger",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Burger",
+    "prices": [{ "type": "default", "price": 69 }],
+    "info": ""
+  },
+  {
+    "name": "Regular Burger",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Burger",
+    "prices": [{ "type": "default", "price": 99 }],
+    "info": ""
+  },
+  {
+    "name": "Zinger Burger (Crispy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Burger",
+    "prices": [{ "type": "default", "price": 99 }],
+    "info": ""
+  },
+  {
+    "name": "2X Zinger Burger",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Burger",
+    "prices": [{ "type": "default", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "FFW Special Burger",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Burger",
+    "prices": [{ "type": "default", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "FFW 2X Secret Burger",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Burger",
+    "prices": [{ "type": "default", "price": 199 }],
+    "info": ""
+  },
+  {
+    "name": "FFW 3X Secret Burger Overloaded",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Burger",
+    "prices": [{ "type": "default", "price": 249 }],
+    "info": ""
+  },
+  {
+    "name": "Pizza Burger",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Burger",
+    "prices": [{ "type": "default", "price": 59 }],
+    "info": ""
+  },
+  {
+    "name": "Aloo Tikki Burger",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Burger",
+    "prices": [{ "type": "default", "price": 59 }],
+    "info": ""
+  },
+  {
+    "name": "Veggie Burger",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Burger",
+    "prices": [{ "type": "default", "price": 99 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Burger",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Burger",
+    "prices": [{ "type": "default", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Crispy Chicken Wrap",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Tortilla Wrap",
+    "prices": [{ "type": "default", "price": 99 }],
+    "info": ""
+  },
+  {
+    "name": "Peri Peri Chicken Wrap",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Tortilla Wrap",
+    "prices": [{ "type": "default", "price": 99 }],
+    "info": ""
+  },
+  {
+    "name": "BBQ Chicken Wrap",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Tortilla Wrap",
+    "prices": [{ "type": "default", "price": 99 }],
+    "info": ""
+  },
+  {
+    "name": "Tikka Chinese Wrap",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Tortilla Wrap",
+    "prices": [{ "type": "default", "price": 119 }],
+    "info": ""
+  },
+  {
+    "name": "Tandoori Chicken Wrap",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Tortilla Wrap",
+    "prices": [{ "type": "default", "price": 129 }],
+    "info": ""
+  },
+  {
+    "name": "Cheese Chinese Wrap Overloaded",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Tortilla Wrap",
+    "prices": [{ "type": "default", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Peri Peri Paneer Wrap",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Tortilla Wrap",
+    "prices": [{ "type": "default", "price": 99 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Tikka Wrap",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Tortilla Wrap",
+    "prices": [{ "type": "default", "price": 99 }],
+    "info": ""
+  },
+  {
+    "name": "Makhni Paneer Wrap",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Tortilla Wrap",
+    "prices": [{ "type": "default", "price": 99 }],
+    "info": ""
+  },
+  {
+    "name": "Malai Paneer Wrap",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Tortilla Wrap",
+    "prices": [{ "type": "default", "price": 99 }],
+    "info": ""
+  },
+  {
+    "name": "Spicy Paneer Wrap",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Tortilla Wrap",
+    "prices": [{ "type": "default", "price": 99 }],
+    "info": ""
+  },
+  {
+    "name": "Tandoori Paneer Wrap",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Tortilla Wrap",
+    "prices": [{ "type": "default", "price": 119 }],
+    "info": ""
+  },
+  {
+    "name": "Mexican Paneer Wrap",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Tortilla Wrap",
+    "prices": [{ "type": "default", "price": 139 }],
+    "info": ""
+  },
+  {
+    "name": "Cheese Paneer Wrap (Overloaded)",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Tortilla Wrap",
+    "prices": [{ "type": "default", "price": 159 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Steam Momos",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Momos",
+    "prices": [{ "type": "10 pcs", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Fry Momos",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Momos",
+    "prices": [{ "type": "10 pcs", "price": 159 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Kurkure Momos",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Momos",
+    "prices": [{ "type": "10 pcs", "price": 179 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Kurkure Momos",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Pan Fry Momos",
+    "prices": [{ "type": "10 pcs", "price": 179 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Chilly Momos",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Pan Fry Momos",
+    "prices": [{ "type": "10 pcs", "price": 189 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Hong Kong Momos",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Pan Fry Momos",
+    "prices": [{ "type": "10 pcs", "price": 199 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Apple Momos",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Pan Fry Momos",
+    "prices": [{ "type": "10 pcs", "price": 199 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Cheese Momos",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Pan Fry Momos",
+    "prices": [{ "type": "10 pcs", "price": 229 }],
+    "info": ""
+  },
+  {
+    "name": "Red Sauce Pasta",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Pasta",
+    "prices": [{ "type": "default", "price": 179 }],
+    "info": ""
+  },
+
+  {
+    "name": "Pink Sauce Pasta",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Pasta",
+    "prices": [{ "type": "default", "price": 179 }],
+    "info": ""
+  },
+  {
+    "name": "White Sauce Pasta",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Pasta",
+    "prices": [{ "type": "default", "price": 199 }],
+    "info": ""
+  },
+  {
+    "name": "White Sauce Pasta",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Pasta",
+    "prices": [{ "type": "default", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Pink Sauce Pasta",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Pasta",
+    "prices": [{ "type": "default", "price": 149 }],
+    "info": ""
+  },
+
+  {
+    "name": "Red Sauce Pasta",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Pasta",
+    "prices": [{ "type": "default", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Broccoli Garden Salad",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Salad",
+    "prices": [{ "type": "default", "price": 199 }],
+    "info": ""
+  },
+  {
+    "name": "Crispy Salad",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Salad",
+    "prices": [{ "type": "default", "price": 199 }],
+    "info": ""
+  },
+  {
+    "name": "Tikka Salad",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Salad",
+    "prices": [{ "type": "default", "price": 299 }],
+    "info": ""
+  },
+  {
+    "name": "Virat Kohli Salad",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Salad",
+    "prices": [{ "type": "default", "price": 249 }],
+    "info": "Cherry, Tomato, Broccoli, Carrot, Red Yellow, Bell Pepper, Cashew, Sesame Seeds, Chicken"
+  },
+  {
+    "name": "Broccoli Garden Salad",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Salad",
+    "prices": [{ "type": "default", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Crispy Salad",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Salad",
+    "prices": [{ "type": "default", "price": 149 }],
+    "info": ""
+  },
+  {
+    "name": "Tikka Salad",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Salad",
+    "prices": [{ "type": "default", "price": 159 }],
+    "info": ""
+  },
+  {
+    "name": "Virat Kohli Salad",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Salad",
+    "prices": [{ "type": "default", "price": 249 }],
+    "info": "Cherry, Tomato, Broccoli, Carrot, Red Yellow, Bell Pepper, Cashew, Sesame Seeds"
+  },
+  {
+    "name": "The Peri Peri Magic Twister",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Potato Twister",
+    "prices": [{ "type": "default", "price": 69 }],
+    "info": ""
+  },
+  {
+    "name": "The Italian Island Twister",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Potato Twister",
+    "prices": [{ "type": "default", "price": 69 }],
+    "info": ""
+  },
+  {
+    "name": "The Tandoori Tadka Twister",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Potato Twister",
+    "prices": [{ "type": "default", "price": 79 }],
+    "info": ""
+  },
+  {
+    "name": "The Spicy Barbeque Twister",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Potato Twister",
+    "prices": [{ "type": "default", "price": 89 }],
+    "info": ""
+  },
+  {
+    "name": "The Cheese Tornedo Twister",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Potato Twister",
+    "prices": [{ "type": "default", "price": 99 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Fry",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Starters",
+    "prices": [
+      { "type": "Half", "price": 130 },
+      { "type": "Full", "price": 230 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Crispy",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Starters",
+    "prices": [
+      { "type": "Half", "price": 140 },
+      { "type": "Full", "price": 250 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Chilly",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "Full", "price": 170 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken 65",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "Full", "price": 190 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Koliwada",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "Full", "price": 190 }],
+    "info": ""
+  },
+  {
+    "name": "Dragon Chicken",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "Full", "price": 190 }],
+    "info": ""
+  },
+  {
+    "name": "Oyster Chicken",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "Full", "price": 190 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Schezwan Dry",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "Full", "price": 190 }],
+    "info": ""
+  },
+  {
+    "name": "Masala Chicken",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Starters",
+    "prices": [
+      { "type": "Half", "price": 130 },
+      { "type": "Full", "price": 190 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Honey Chicken",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Starters",
+    "prices": [
+      { "type": "Half", "price": 130 },
+      { "type": "Full", "price": 190 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Smoky Chicken",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "Full", "price": 200 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Satay",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "Full", "price": 300 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Lollipop",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Lollipop",
+    "prices": [
+      { "type": "H-3 pcs", "price": 100 },
+      { "type": "F-6 pcs", "price": 180 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Schezwan Lollipop",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Lollipop",
+    "prices": [
+      { "type": "H-3 pcs", "price": 110 },
+      { "type": "F-6 pcs", "price": 200 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Apple Lollipop",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Lollipop",
+    "prices": [
+      { "type": "H-3 pcs", "price": 110 },
+      { "type": "F-6 pcs", "price": 190 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "BBQ Lollipop",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Lollipop",
+    "prices": [{ "type": "Full", "price": 240 }],
+    "info": ""
+  },
+  {
+    "name": "Lollipop Gravy",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Lollipop",
+    "prices": [{ "type": "Full", "price": 200 }],
+    "info": ""
+  },
+  {
+    "name": "Crispy Prawns",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Prawns Starters",
+    "prices": [
+      { "type": "Half", "price": 150 },
+      { "type": "Full", "price": 260 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Prawns 65",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Prawns Starters",
+    "prices": [{ "type": "Full", "price": 240 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns Koliwada",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Prawns Starters",
+    "prices": [{ "type": "Full", "price": 230 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns Garlic Dry",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Prawns Starters",
+    "prices": [{ "type": "Full", "price": 230 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns Manchurian",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Prawns Starters",
+    "prices": [{ "type": "Full", "price": 230 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns Chilly Dry",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Prawns Starters",
+    "prices": [{ "type": "Full", "price": 210 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns Schezwan Dry",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Prawns Starters",
+    "prices": [{ "type": "Full", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Manchow Soup",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Soups",
+    "prices": [
+      { "type": "Half", "price": 70 },
+      { "type": "Full", "price": 120 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Clear Soup",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Soups",
+    "prices": [
+      { "type": "Half", "price": 80 },
+      { "type": "Full", "price": 130 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Sweet Corn Soup",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Soups",
+    "prices": [
+      { "type": "Half", "price": 80 },
+      { "type": "Full", "price": 130 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Hot & Sour Chicken Soup",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Soups",
+    "prices": [
+      { "type": "Half", "price": 80 },
+      { "type": "Full", "price": 130 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Royal Soup",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Soups",
+    "prices": [
+      { "type": "Half", "price": 90 },
+      { "type": "Full", "price": 130 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Noodle Soup",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Soups",
+    "prices": [
+      { "type": "Half", "price": 70 },
+      { "type": "Full", "price": 120 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Prawns Manchow Soup",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Prawns Soups",
+    "prices": [{ "type": "Full", "price": 140 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns Hot & Sweet Soup",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Prawns Soups",
+    "prices": [{ "type": "Full", "price": 140 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns Schezwan Soup",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Prawns Soups",
+    "prices": [{ "type": "Full", "price": 150 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns Royal Soup",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Prawns Soups",
+    "prices": [{ "type": "Full", "price": 150 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Chinese Bhel",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Chinese Bhel",
+    "prices": [{ "type": "default", "price": 100 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Manchurian Bhel",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Chinese Bhel",
+    "prices": [{ "type": "default", "price": 100 }],
+    "info": ""
+  },
+  {
+    "name": "Chinese Kepsa Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Kepsa Rice",
+    "prices": [
+      { "type": "Half", "price": 450 },
+      { "type": "Full", "price": 750 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Egg Fried Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Chicken)",
+    "prices": [
+      { "type": "Half", "price": 70 },
+      { "type": "Full", "price": 120 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Fried Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Chicken)",
+    "prices": [
+      { "type": "Half", "price": 80 },
+      { "type": "Full", "price": 140 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Schezwan Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Chicken)",
+    "prices": [
+      { "type": "Half", "price": 90 },
+      { "type": "Full", "price": 150 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Combination Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Chicken)",
+    "prices": [
+      { "type": "Half", "price": 90 },
+      { "type": "Full", "price": 160 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Singapore Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Chicken)",
+    "prices": [
+      { "type": "Half", "price": 100 },
+      { "type": "Full", "price": 160 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Hong Kong Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Chicken)",
+    "prices": [
+      { "type": "Half", "price": 130 },
+      { "type": "Full", "price": 160 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Triple Rice (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Chicken)",
+    "prices": [{ "type": "Full", "price": 210 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Chopper Rice (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Chicken)",
+    "prices": [{ "type": "Full", "price": 210 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Packing Rice (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Chicken)",
+    "prices": [{ "type": "Full", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Manchurian Rice (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Chicken)",
+    "prices": [{ "type": "Full", "price": 210 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Brunt Garlic Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Chicken)",
+    "prices": [{ "type": "Full", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken FFW Special Fried Rice (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Chicken)",
+    "prices": [{ "type": "Full", "price": 240 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Chilly Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Mix Rice",
+    "prices": [{ "type": "Full", "price": 280 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Lollipop Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Mix Rice",
+    "prices": [{ "type": "Full", "price": 280 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Crispy Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Mix Rice",
+    "prices": [{ "type": "Full", "price": 350 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns Fried Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Prawns)",
+    "prices": [
+      { "type": "Half", "price": 100 },
+      { "type": "Full", "price": 180 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Prawns Schezwan Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Prawns)",
+    "prices": [
+      { "type": "Half", "price": 110 },
+      { "type": "Full", "price": 200 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Prawns Combination Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Prawns)",
+    "prices": [
+      { "type": "Half", "price": 90 },
+      { "type": "Full", "price": 160 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Prawns Singapore Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Prawns)",
+    "prices": [
+      { "type": "Half", "price": 120 },
+      { "type": "Full", "price": 220 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Prawns Hong Kong Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Prawns)",
+    "prices": [
+      { "type": "Half", "price": 150 },
+      { "type": "Full", "price": 260 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Prawns Brunt Garlic Rice",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Prawns)",
+    "prices": [
+      { "type": "Half", "price": 120 },
+      { "type": "Full", "price": 220 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Prawns Triple Rice (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Prawns)",
+    "prices": [{ "type": "Full", "price": 240 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns Chopper Rice (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Prawns)",
+    "prices": [{ "type": "Full", "price": 240 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns Packing Rice (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Prawns)",
+    "prices": [{ "type": "Full", "price": 260 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns FFW Special Fried Rice (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Fried Rice (Prawns)",
+    "prices": [{ "type": "Full", "price": 260 }],
+    "info": ""
+  },
+  {
+    "name": "Egg Hakka Noodles",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Chicken)",
+    "prices": [
+      { "type": "Half", "price": 70 },
+      { "type": "Full", "price": 120 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Hakka Noodles",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Chicken)",
+    "prices": [
+      { "type": "Half", "price": 80 },
+      { "type": "Full", "price": 140 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Schezwan Noodles",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Chicken)",
+    "prices": [
+      { "type": "Half", "price": 90 },
+      { "type": "Full", "price": 150 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Singapore Noodles",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Chicken)",
+    "prices": [
+      { "type": "Half", "price": 100 },
+      { "type": "Full", "price": 160 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Hong Kong Noodles",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Chicken)",
+    "prices": [
+      { "type": "Half", "price": 100 },
+      { "type": "Full", "price": 160 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Chicken Brunt Garlic Noodles",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Chicken)",
+    "prices": [{ "type": "Full", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Chilly Garlic Noodles",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Chicken)",
+    "prices": [{ "type": "Full", "price": 240 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Triple Noodles (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Chicken)",
+    "prices": [{ "type": "Full", "price": 210 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Manchurian Noodles (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Chicken)",
+    "prices": [{ "type": "Full", "price": 210 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Chopper Noodles (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Chicken)",
+    "prices": [{ "type": "Full", "price": 210 }],
+    "info": ""
+  },
+  {
+    "name": "FFW Special Noodles (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Chicken)",
+    "prices": [{ "type": "Full", "price": 240 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns Hakka Noodles",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Prawns)",
+    "prices": [
+      { "type": "Half", "price": 100 },
+      { "type": "Full", "price": 180 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Prawns Schezwan Noodles",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Prawns)",
+    "prices": [
+      { "type": "Half", "price": 110 },
+      { "type": "Full", "price": 200 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Prawns Brunt Garlic Noodles",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Prawns)",
+    "prices": [
+      { "type": "Half", "price": 120 },
+      { "type": "Full", "price": 220 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Prawns Singapore Noodles",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Prawns)",
+    "prices": [
+      { "type": "Half", "price": 120 },
+      { "type": "Full", "price": 220 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Prawns Hong Kong Noodles",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Prawns)",
+    "prices": [
+      { "type": "Half", "price": 150 },
+      { "type": "Full", "price": 240 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Prawns Triple Noodles (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Prawns)",
+    "prices": [{ "type": "Full", "price": 240 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns Manchurian Noodles (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Prawns)",
+    "prices": [{ "type": "Full", "price": 240 }],
+    "info": ""
+  },
+  {
+    "name": "Prawns Chopper Noodles (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Prawns)",
+    "prices": [{ "type": "Full", "price": 240 }],
+    "info": ""
+  },
+  {
+    "name": "FFW Prawns Special Noodles (With Gravy)",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Noodles (Prawns)",
+    "prices": [{ "type": "Full", "price": 260 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Chilly Gravy",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Gravy",
+    "prices": [{ "type": "Full", "price": 180 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Manchurian",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Gravy",
+    "prices": [{ "type": "Full", "price": 180 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Hot & Sour",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Gravy",
+    "prices": [{ "type": "Full", "price": 180 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Schezwan",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Gravy",
+    "prices": [{ "type": "Full", "price": 190 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken 65",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Gravy",
+    "prices": [{ "type": "Full", "price": 190 }],
+    "info": ""
+  },
+  {
+    "name": "Chicken Royal",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Gravy",
+    "prices": [{ "type": "Full", "price": 190 }],
+    "info": ""
+  },
+  {
+    "name": "Veg. Manchurian",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Gravy",
+    "prices": [{ "type": "Full", "price": 160 }],
+    "info": ""
+  },
+  {
+    "name": "Veg 65 Gravy",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Gravy",
+    "prices": [{ "type": "Full", "price": 160 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Chilly",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Gravy",
+    "prices": [{ "type": "Full", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Manchurian",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Gravy",
+    "prices": [{ "type": "Full", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Schezwan",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Gravy",
+    "prices": [{ "type": "Full", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer 65",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Gravy",
+    "prices": [{ "type": "Full", "price": 230 }],
+    "info": ""
+  },
+  {
+    "name": "Veg. Manchurian",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "default", "price": 160 }],
+    "info": ""
+  },
+  {
+    "name": "Veg. 65",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "default", "price": 180 }],
+    "info": ""
+  },
+  {
+    "name": "Veg. Crispy",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "default", "price": 230 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Chilly",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "default", "price": 190 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Crispy",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "default", "price": 270 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Manchurian",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "default", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Schezwan",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "default", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Hong Kong",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "default", "price": 240 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Satay",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "default", "price": 240 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Hot Garlic",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Starters",
+    "prices": [{ "type": "default", "price": 240 }],
+    "info": ""
+  },
+  {
+    "name": "Veg. Tomato Basil Soup",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Soups",
+    "prices": [
+      { "type": "Half", "price": 70 },
+      { "type": "Full", "price": 120 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Manchow Soup",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Soups",
+    "prices": [
+      { "type": "Half", "price": 70 },
+      { "type": "Full", "price": 120 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Schezwan Soup",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Soups",
+    "prices": [
+      { "type": "Half", "price": 70 },
+      { "type": "Full", "price": 120 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Mushroom Soup",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Soups",
+    "prices": [
+      { "type": "Half", "price": 80 },
+      { "type": "Full", "price": 130 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Clear Soup",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Soups",
+    "prices": [
+      { "type": "Half", "price": 80 },
+      { "type": "Full", "price": 140 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Sweet Corn Soup",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Soups",
+    "prices": [
+      { "type": "Half", "price": 90 },
+      { "type": "Full", "price": 150 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Broccoli Soup",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Soups",
+    "prices": [
+      { "type": "Half", "price": 100 },
+      { "type": "Full", "price": 180 }
+    ],
+    "info": ""
+  },
+
+  {
+    "name": "Veg. Fried Rice",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [
+      { "type": "Half", "price": 70 },
+      { "type": "Full", "price": 120 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Schezwan Rice",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [
+      { "type": "Half", "price": 80 },
+      { "type": "Full", "price": 140 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Combination Rice",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [
+      { "type": "Half", "price": 90 },
+      { "type": "Full", "price": 140 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Singapore Rice",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [
+      { "type": "Half", "price": 100 },
+      { "type": "Full", "price": 160 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Hong Kong Rice",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [
+      { "type": "Half", "price": 100 },
+      { "type": "Full", "price": 160 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Triple Rice (With Gravy)",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [{ "type": "Full", "price": 200 }],
+    "info": ""
+  },
+  {
+    "name": "Veg. Chopper Rice (With Gravy)",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [{ "type": "Full", "price": 200 }],
+    "info": ""
+  },
+  {
+    "name": "Veg. Packing Rice (With Gravy)",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [{ "type": "Full", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Veg. Manchurian Rice (With Gravy)",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [{ "type": "Full", "price": 200 }],
+    "info": ""
+  },
+  {
+    "name": "Veg. Brunt Garlic Rice",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [{ "type": "Full", "price": 210 }],
+    "info": ""
+  },
+  {
+    "name": "Veg. FFW Special Fried Rice (With Gravy)",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [{ "type": "Full", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Fried Rice",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [{ "type": "Full", "price": 150 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Schezwan Rice",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [{ "type": "Full", "price": 170 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Brunt Garlic Rice",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [{ "type": "Full", "price": 230 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Crispy Rice",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [{ "type": "Full", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Triple Rice (With Gravy)",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [{ "type": "Full", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Chilly Rice",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [{ "type": "Full", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Chopper Rice (With Gravy)",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [{ "type": "Full", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Paneer Manchurian Rice (With Gravy)",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Fried Rice (Veg)",
+    "prices": [{ "type": "Full", "price": 220 }],
+    "info": ""
+  },
+  {
+    "name": "Veg. Hakka Noodles",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Hakka Noodles",
+    "prices": [
+      { "type": "Half", "price": 70 },
+      { "type": "Full", "price": 120 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Schezwan Noodles",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Hakka Noodles",
+    "prices": [
+      { "type": "Half", "price": 80 },
+      { "type": "Full", "price": 140 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Hong Kong Noodles",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Hakka Noodles",
+    "prices": [
+      { "type": "Half", "price": 80 },
+      { "type": "Full", "price": 160 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Singapore Noodles",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Hakka Noodles",
+    "prices": [
+      { "type": "Half", "price": 100 },
+      { "type": "Full", "price": 160 }
+    ],
+    "info": ""
+  },
+  {
+    "name": "Veg. Burnt Garlic Noodles",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Hakka Noodles",
+    "prices": [{ "type": "Full", "price": 210 }],
+    "info": ""
+  },
+  {
+    "name": "Veg. Triple Noodles (With Gravy)",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Hakka Noodles",
+    "prices": [{ "type": "Full", "price": 200 }],
+    "info": ""
+  },
+  {
+    "name": "Classic Non-Veg Fried Rice Meal",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Meal",
+    "prices": [{ "type": "Full", "price": 199 }],
+    "info": "Full Fried Rice, Half Manchow Soup"
+  },
+  {
+    "name": "Classic Non-Veg Noodles Meal",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Meal",
+    "prices": [{ "type": "Full", "price": 199 }],
+    "info": "Full Noodles, Half Manchow Soup"
+  },
+  {
+    "name": "Classic Non-Veg Combination Rice Meal",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Meal",
+    "prices": [{ "type": "Full", "price": 249 }],
+    "info": "Combination Rice Full, Lollipop 3 pcs."
+  },
+  {
+    "name": "Premium Non-Veg Meal",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Meal",
+    "prices": [{ "type": "Full", "price": 299 }],
+    "info": "Full Chicken Chilly, Full Schezwan Fried Rice"
+  },
+  {
+    "name": "Premium Non-Veg Crispy Meal",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Meal",
+    "prices": [{ "type": "Full", "price": 319 }],
+    "info": "Half Manchow Soup, Full Fried Rice, Half Crispy"
+  },
+  {
+    "name": "Premium Non-Veg Noodles Meal",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Meal",
+    "prices": [{ "type": "Full", "price": 319 }],
+    "info": "Half Manchow Soup, Full Noodles, Half Veg Crispy"
+  },
+  {
+    "name": "Legend Non-Veg Meal",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Meal",
+    "prices": [{ "type": "Full", "price": 499 }],
+    "info": "Chicken Crispy Full, Full Fried Rice, Full Noodles"
+  },
+  {
+    "name": "Legend Non-Veg Rice Meal",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Meal",
+    "prices": [{ "type": "Full", "price": 499 }],
+    "info": "Singapore Rice Full, Hong Kong Rice Full, Apple Lollipop Full"
+  },
+  {
+    "name": "Premium Veg Combination Rice Meal",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Meal",
+    "prices": [{ "type": "Full", "price": 299 }],
+    "info": "Combination Rice Full, Paneer Chilly Full"
+  },
+  {
+    "name": "Premium Veg 65 Meal",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Meal",
+    "prices": [{ "type": "Full", "price": 299 }],
+    "info": "Combination Rice Full, Veg 65"
+  },
+  {
+    "name": "Classic Veg Fried Rice Meal",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Meal",
+    "prices": [{ "type": "Full", "price": 179 }],
+    "info": "Full Fried Rice, Half Manchow Soup"
+  },
+  {
+    "name": "Classic Veg Noodles Meal",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Meal",
+    "prices": [{ "type": "Full", "price": 179 }],
+    "info": "Full Noodles, Half Manchow Soup"
+  },
+  {
+    "name": "Legend Veg Meal",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Meal",
+    "prices": [{ "type": "Full", "price": 419 }],
+    "info": "Full Fried Rice, Full Noodles, Paneer Chilly"
+  },
+  {
+    "name": "Legend Veg Rice Meal",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Meal",
+    "prices": [{ "type": "Full", "price": 499 }],
+    "info": "Singapore Rice Full, Hong Kong Rice Full, Paneer Chilly"
+  },
+
+  {
+    "name": "Classic Veg Meal",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Meal (Pizza)",
+    "prices": [
+      { "type": "S(8\")", "price": 279 },
+      { "type": "M(8\")", "price": 389 }
+    ],
+    "info": "Margherita Pizza, Veggie Burger, Fries"
+  },
+  {
+    "name": "Classic Non-Veg Meal",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Meal (Pizza)",
+    "prices": [
+      { "type": "S(8\")", "price": 289 },
+      { "type": "M(8\")", "price": 429 }
+    ],
+    "info": "Regular Chicken Pizza, Burger, Fries"
+  },
+  {
+    "name": "Premium Veg Meal",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Meal (Pizza)",
+    "prices": [
+      { "type": "S(8\")", "price": 299 },
+      { "type": "M(8\")", "price": 429 }
+    ],
+    "info": "Simply Veg Pizza, Burger, Fries"
+  },
+  {
+    "name": "Premium Non-Veg Meal",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Meal (Pizza)",
+    "prices": [
+      { "type": "S(8\")", "price": 329 },
+      { "type": "M(8\")", "price": 499 }
+    ],
+    "info": "Fiery Chicken Pizza, Burger, Fries"
+  },
+  {
+    "name": "Legend Veg Meal",
+    "image": "",
+    "category": "veg",
+    "subcategory": "Meal (Pizza)",
+    "prices": [
+      { "type": "S(8\")", "price": 309 },
+      { "type": "M(8\")", "price": 439 }
+    ],
+    "info": "Peri Peri Paneer Pizza, Burger, Fries"
+  },
+  {
+    "name": "Legend Non-Veg Meal",
+    "image": "",
+    "category": "nonveg",
+    "subcategory": "Meal (Pizza)",
+    "prices": [
+      { "type": "S(8\")", "price": 419 },
+      { "type": "M(8\")", "price": 579 }
+    ],
+    "info": "Chicken Tikka Pizza, Burger, Fries"
+  },
+  {
+    "name": "Burger Combo Non-Veg Zinger",
+    "image": "",
+    "category": "Non Veg",
+    "subcategory": "Burger Combo",
+    "prices": [{ "type": "default", "price": 239 }],
+    "info": "Zinger Burger, 6 pcs Nuggets, Fries"
+  },
+  {
+    "name": "Burger Combo Non-Veg 2 Regular",
+    "image": "",
+    "category": "Non Veg",
+    "subcategory": "Burger Combo",
+    "prices": [{ "type": "default", "price": 239 }],
+    "info": "2 Regular Burger, Fries"
+  },
+  {
+    "name": "Burger Combo Veg 2 Veggie",
+    "image": "",
+    "category": "Veg",
+    "subcategory": "Burger Combo",
+    "prices": [{ "type": "default", "price": 229 }],
+    "info": "2 Veggie Burger, Fries"
+  },
+  {
+    "name": "Burger Combo Veg Stuff Pocket",
+    "image": "",
+    "category": "Veg",
+    "subcategory": "Burger Combo",
+    "prices": [{ "type": "default", "price": 269 }],
+    "info": "Veg Stuff Pocket, Burger, Fries"
+  }
+]

@@ -1,0 +1,142 @@
+<div class="filter-container">
+  <div class="search-bar flex">
+    <mat-form-field>
+      <mat-label>Search Menu</mat-label>
+      <input
+        matInput
+        [(ngModel)]="searchQuery"
+        (ngModelChange)="onSearchQueryChange($event)"
+        placeholder="Dish, Category"
+      />
+      <button mat-icon-button matSuffix (click)="filterMenu()">
+        <mat-icon>search</mat-icon>
+      </button>
+    </mat-form-field>
+  </div>
+  <div class="flex action-container">
+    <div class="drop-down-container">
+      <mat-form-field>
+        <mat-label>Choose Categories</mat-label>
+        <mat-select
+          [(ngModel)]="selectedCategoryOptions"
+          multiple
+          (selectionChange)="filterMenu()"
+        >
+          <mat-option *ngFor="let option of categoryOptions" [value]="option">
+            {{ option }}
+          </mat-option>
+        </mat-select>
+      </mat-form-field>
+    </div>
+
+    <mat-button-toggle-group
+      [(ngModel)]="selectedTypeOptions"
+      aria-label="Veg or Non-Veg"
+      (valueChange)="filterMenu()"
+    >
+      <mat-button-toggle
+        [value]="['veg']"
+        [checked]="selectedTypeOptions.includes('veg')"
+        >Veg</mat-button-toggle
+      >
+      <mat-button-toggle
+        [value]="['nonveg']"
+        [checked]="selectedTypeOptions.includes('nonveg')"
+        >Non-Veg</mat-button-toggle
+      >
+      <mat-button-toggle value="all" (change)="toggleAll()"
+        >All</mat-button-toggle
+      >
+    </mat-button-toggle-group>
+
+    <button class="reset-button" mat-raised-button (click)="resetAllFilters()">
+      Reset
+    </button>
+  </div>
+</div>
+
+<div class="menu-container">
+  <p *ngIf="!pagesOptions.length">No Items Found</p>
+  <div class="category-container" *ngFor="let item of currentSelections">
+    <h2 class="category-text">{{ item }}</h2>
+    <div class="item-container">
+      <div
+        class="menu-item-card"
+        *ngFor="let menuItem of getItemsFromFormatedData(item)"
+      >
+        <div class="img">
+          <img
+            class="w-[100%] h-[100%]"
+            *ngIf="menuItem.image && menuItem.image.length"
+            [src]="menuItem.image"
+            alt=""
+          />
+        </div>
+        <p class="item-name">{{ menuItem.name }}</p>
+        <div class="item-action w-[100%] h-[30px] flex justify-between">
+          <img
+            *ngIf="menuItem.category.toLocaleLowerCase() == 'veg'"
+            src="assets/images/veg.png"
+            class="w-[30px] h-[30px]"
+            alt="Veg"
+          />
+          <img
+            class="w-[30px] h-[30px]"
+            src="assets/images/non-veg.png"
+            *ngIf="menuItem.category.toLocaleLowerCase() == 'nonveg'"
+            alt="Non Veg"
+          />
+          <button
+            mat-button
+            *ngIf="menuItem.info && menuItem.info.length"
+            (click)="showTooltip(menuItem.info)"
+          >
+            Ingredients <mat-icon>info</mat-icon>
+          </button>
+        </div>
+        <div class="price-section">
+          <div class="price-continer" *ngFor="let price of menuItem.prices">
+            <div class="item-price-type">
+              {{ price.type == "default" ? "Price" : price.type }}
+            </div>
+            <div class="item-price-value">
+              {{ price.price | currency : "INR" : "symbol" : "1.0-0" }}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div
+  class="pagination-container flex justify-center items-center"
+  *ngIf="pagesOptions.length"
+>
+  <button
+    mat-raised-button
+    class="flex justify-center no-select"
+    [disabled]="currentpage == pagesOptions[0]"
+    (click)="changePage(-1)"
+  >
+    prev
+  </button>
+  <div class="flex page-container">
+    <p
+      class="no-select"
+      [ngClass]="{ currentPage: currentpage == page }"
+      *ngFor="let page of pagesOptions"
+      (click)="setCurrentPage(page)"
+    >
+      {{ page }}
+    </p>
+  </div>
+  <button
+    mat-button
+    class="flex justify-center no-select"
+    (click)="changePage(1)"
+    [disabled]="currentpage == pagesOptions[pagesOptions.length - 1]"
+  >
+    next
+  </button>
+</div>

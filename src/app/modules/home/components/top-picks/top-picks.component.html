@@ -1,5 +1,5 @@
 <div class="top-pick-container bg-primary">
-  <h1 class="heading-text text-center mb-[20px]">Top pick for you</h1>
+  <h1 class="heading-text text-center mb-[20px]">Top picks for you</h1>
   <div class="card-container w-[100%]">
     <div class="card-section flex">
       <div class="card bg-primary">
@@ -9,7 +9,13 @@
 
         <div class="card-text">
           <p class="dish-name-text">FFW Secret Overloaded Pizza</p>
-          <p class="dish-info-text"></p>
+          <button
+            mat-raised-button
+            class="menu-button mt-[10px]"
+            (click)="sendData('FFW Secret Overloaded Pizza')"
+          >
+            know more <mat-icon>info</mat-icon>
+          </button>
         </div>
       </div>
       <div class="card bg-primary">
@@ -18,7 +24,13 @@
         </div>
         <div class="card-text">
           <p class="dish-name-text">FFW Secret Overloaded sandwich</p>
-          <p class="dish-info-text"></p>
+          <button
+            mat-raised-button
+            class="menu-button mt-[10px]"
+            (click)="sendData('FFW Secret Overloaded sandwich')"
+          >
+            know more <mat-icon>info</mat-icon>
+          </button>
         </div>
       </div>
       <div class="card bg-primary">
@@ -27,11 +39,17 @@
         </div>
         <div class="card-text">
           <p class="dish-name-text">White sauce pasta</p>
-          <p class="dish-info-text"></p>
+          <button
+            mat-raised-button
+            class="menu-button mt-[10px]"
+            (click)="sendData('White sauce pasta')"
+          >
+            know more <mat-icon>info</mat-icon>
+          </button>
         </div>
       </div>
     </div>
-    <button class="menu-button" mat-raised-button>
+    <button class="menu-button" routerLink="/menu" mat-raised-button>
       Explore Menu <mat-icon>subdirectory_arrow_right</mat-icon>
     </button>
   </div>

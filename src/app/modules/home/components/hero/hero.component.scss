@@ -1,5 +1,5 @@
 .hero-container {
-  height: calc(100vh - 60px);
+  height: calc(100vh - 80px);
   width: 100%;
   display: flex;
   background-image: url("/assets/images/hero-bg.jpg");
@@ -7,7 +7,7 @@
   background-position: center;
   background-repeat: no-repeat;
   margin: auto;
-  margin-top: 60px;
+  margin-top: 80px;
   * {
     z-index: 2;
   }
@@ -40,28 +40,27 @@
 }
 .download-button {
   gap: 10px;
-  width: 200px;
   padding: 10px 20px;
-  background-color: #0b0802;
-  border: 1px solid #f28300;
+  width: 200px;
+  background-color: #0b0802 !important;
+  border: 1px solid #f28300 !important;
   transition: all 0.3s ease-in-out;
-  border-radius: 10px;
+  border-radius: 5px;
   &:hover {
-    background-color: #f28300;
-    border: none;
+    background-color: #f28300 !important;
+    border: none !important;
   }
 }
 .search-button {
   gap: 10px;
-  width: 200px;
-  padding: 10px 20px;
   transition: all 0.3s ease-in-out;
-  background-color: #f28300;
-  border-radius: 10px;
+  background-color: #f28300 !important;
+  border-radius: 5px !important;
+  width: 200px;
   border: 1px solid transparent;
   &:hover {
-    background-color: #0b0802;
-    border: 1px solid #f28300;
+    background-color: #0b0802 !important;
+    border: 1px solid #f28300 !important;
   }
 }
 .action-container {
@@ -79,16 +78,16 @@
   .hero-slogan-text {
     width: 100%;
   }
-  :host::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.5); /* Black color with transparency */
-    z-index: 1; /* Ensure overlay is above the background */
-  }
+  // :host::before {
+  //   content: "";
+  //   position: absolute;
+  //   top: 0;
+  //   left: 0;
+  //   width: 100%;
+  //   height: 100%;
+  //   background-color: rgba(0, 0, 0, 0.5); /* Black color with transparency */
+  //   z-index: 1; /* Ensure overlay is above the background */
+  // }
 }
 
 @media (max-width: 750px) {
@@ -102,9 +101,20 @@
     flex-direction: column;
     gap: 20px;
   }
+  .hero-slogan-text {
+    background-color: #0b0802a8;
+    border-radius: 10px;
+    padding: 10px;
+  }
 }
 
 @media (max-width: 590px) {
+  .hero-container {
+    background-image: url("/assets/images/hero-mobile-bg.jpg");
+  }
+  .hero-text-container {
+    padding: 0 30px;
+  }
   .hero-container {
     padding-top: 70px;
   }

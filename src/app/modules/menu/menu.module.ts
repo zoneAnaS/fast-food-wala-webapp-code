@@ -1,0 +1,11 @@
+import { NgModule } from '@angular/core';
+import { CommonModule } from '@angular/common';
+
+import { MenuRoutingModule } from './menu-routing.module';
+import { MenuPageComponent } from './pages/menu-page/menu-page.component';
+
+@NgModule({
+  declarations: [],
+  imports: [CommonModule, MenuRoutingModule, MenuPageComponent],
+})
+export class MenuModule {}
