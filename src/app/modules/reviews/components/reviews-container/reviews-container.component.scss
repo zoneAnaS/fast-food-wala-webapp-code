@@ -1,0 +1,42 @@
+.review-container {
+  margin: auto;
+  min-height: 70vh;
+  margin-top: 80px;
+  width: 85%;
+  padding: 20px 30px;
+  .head-text {
+    font-size: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 500;
+    color: #ca1305 !important;
+  }
+  .text-red {
+    color: #ca1305 !important;
+  }
+}
+.text-gold {
+  color: gold !important;
+}
+
+.filler-text {
+  width: 500px;
+  max-width: 100%;
+  margin: auto;
+  margin-bottom: 20px;
+}
+.rev-head {
+  font-size: 15px;
+  margin-bottom: 10px;
+  text-align: center;
+  font-weight: 500;
+}
+.card-icon {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ca1305;
+  border-radius: 50%;
+}

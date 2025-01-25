@@ -1,5 +1,5 @@
 <nav
-  class="nav-bar h-[80px] p-[10px] pl-[50px] pr-[50px] flex justify-between"
+  class="nav-bar h-[80px] p-[10px] pl-[50px] pr-[50px] flex justify-between items-center"
   [ngClass]="{ scrolled: isScrolled }"
 >
   <div class="h-[100%] flex items-center">
@@ -11,8 +11,53 @@
     <!-- <p class="logo-text text-secondary">FAST FOOD WALA.</p> -->
   </div>
 
-  <ul class="flex justify-center items-center nav-link-container">
-    <li class="nav-link" routerLink="/home" routerLinkActive="active">Home</li>
-    <li class="nav-link" routerLink="/menu" routerLinkActive="active">Menu</li>
+  <i
+    class="fa-solid fa-bars fa-lg small-window"
+    (click)="toggleBar()"
+    *ngIf="!isBarVisible"
+  ></i>
+
+  <i
+    class="fa-solid fa-x fa-lg small-window"
+    (click)="toggleBar()"
+    *ngIf="isBarVisible"
+  ></i>
+
+  <ul
+    class="flex justify-center items-center nav-link-container"
+    [ngClass]="{ open: isBarVisible }"
+  >
+    <li
+      (click)="toggleBar()"
+      class="nav-link"
+      routerLink="/home"
+      routerLinkActive="active"
+    >
+      Home
+    </li>
+    <li
+      (click)="toggleBar()"
+      class="nav-link"
+      routerLink="/menu"
+      routerLinkActive="active"
+    >
+      Menu
+    </li>
+    <li
+      (click)="toggleBar()"
+      class="nav-link"
+      routerLink="/reviews"
+      routerLinkActive="active"
+    >
+      Reviews
+    </li>
+    <li
+      (click)="toggleBar()"
+      class="nav-link"
+      routerLink="/about-us"
+      routerLinkActive="active"
+    >
+      About Us
+    </li>
   </ul>
 </nav>

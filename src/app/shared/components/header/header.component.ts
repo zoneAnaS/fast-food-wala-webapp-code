@@ -1,4 +1,4 @@
-import { Component, HostListener } from '@angular/core';
+import { Component, HostListener, OnInit } from '@angular/core';
 import { MaterialModule } from '../../modules/material/material.module';
 
 @Component({
@@ -7,8 +7,15 @@ import { MaterialModule } from '../../modules/material/material.module';
   templateUrl: './header.component.html',
   styleUrl: './header.component.scss',
 })
-export class HeaderComponent {
+export class HeaderComponent implements OnInit {
+  ngOnInit(): void {}
+
   isScrolled: boolean = false;
+  isBarVisible: boolean = false;
+
+  toggleBar() {
+    this.isBarVisible = !this.isBarVisible;
+  }
 
   // Listen to the window scroll event
   @HostListener('window:scroll', ['$event'])

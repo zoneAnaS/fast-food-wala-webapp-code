@@ -12,6 +12,16 @@ export const routes: Routes = [
       import('./modules/menu/menu.module').then((m) => m.MenuModule), // Lazy load the Menu module
   },
   {
+    path: 'reviews',
+    loadChildren: () =>
+      import('./modules/reviews/reviews.module').then((m) => m.ReviewsModule), // Lazy load the Menu module
+  },
+  {
+    path: 'about-us',
+    loadChildren: () =>
+      import('./modules/about-us/about-us.module').then((m) => m.AboutUsModule), // Lazy load the Menu module
+  },
+  {
     path: '', // This will reroute to 'home' if no route is matched
     redirectTo: '/home',
     pathMatch: 'full',

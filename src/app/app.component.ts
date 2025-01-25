@@ -11,15 +11,7 @@ import { FooterComponent } from './shared/components/footer/footer.component';
   styleUrl: './app.component.scss',
 })
 export class AppComponent implements OnInit {
-  joinUsTextVisible = false;
-  private timer: any;
-  time: number = 2000;
-  ngOnInit(): void {
-    const button = document.querySelector('.join-btn') as HTMLButtonElement;
-    // Periodically toggle text visibility
-    setTimeout(() => {
-      this.joinUsTextVisible = true;
-    }, 5000); // 5 seconds
-  }
+  joinUsTextVisible = true;
+  ngOnInit(): void {}
   title = 'fast-food-wala-webapp-code';
 }

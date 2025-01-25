@@ -26,11 +26,12 @@
   left: 0;
   right: 0;
   width: 100%;
-  background: rgba(0, 0, 0, 0.25);
+  background-color: #0b0802;
   box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
-  backdrop-filter: blur(5px);
-  -webkit-backdrop-filter: blur(2px);
-  z-index: 1000;
+  z-index: 1300;
+}
+.small-window {
+  display: none;
 }
 
 .scrolled {
@@ -40,5 +41,27 @@
 @media (max-width: 600px) {
   .nav-bar {
     padding: 10px;
+  }
+}
+.open {
+  left: 0px;
+}
+@media (max-width: 650px) {
+  ul {
+    position: absolute;
+    top: 0%;
+    background-color: #0b0802;
+    width: 200px;
+    height: calc(100vh);
+    z-index: 1000;
+    left: -200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s ease-in-out;
+  }
+  .small-window {
+    display: block;
   }
 }
