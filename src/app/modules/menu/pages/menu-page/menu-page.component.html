@@ -56,7 +56,7 @@
 </div>
 
 <div class="menu-container">
-  <p *ngIf="!pagesOptions.length">No Items Found</p>
+  <p *ngIf="!pagesOptions.length">{{ fillerText }}</p>
   <div class="category-container" *ngFor="let item of currentSelections">
     <h2 class="category-text">{{ item }}</h2>
     <div class="item-container">
@@ -116,10 +116,10 @@
   <button
     mat-raised-button
     class="flex justify-center no-select"
-    [disabled]="currentpage == pagesOptions[0]"
+    *ngIf="!(currentpage == pagesOptions[0])"
     (click)="changePage(-1)"
   >
-    prev
+    <mat-icon>keyboard_arrow_left</mat-icon> prev
   </button>
   <div class="flex page-container">
     <p
@@ -133,10 +133,11 @@
   </div>
   <button
     mat-button
-    class="flex justify-center no-select"
+    class="flex justify-center no-select r-custom-button"
     (click)="changePage(1)"
-    [disabled]="currentpage == pagesOptions[pagesOptions.length - 1]"
+    *ngIf="!(currentpage == pagesOptions[pagesOptions.length - 1])"
   >
-    next
+    <mat-icon class="r-icon">keyboard_arrow_right</mat-icon>
+    <span class="r-text">next</span>
   </button>
 </div>

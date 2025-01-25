@@ -4,11 +4,10 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        primary: '#0b0802',  // Set your primary color
-        secondary: '#f28300' // Set your secondary color
-      }
+        primary: "#0b0802", // Set your primary color
+        secondary: "#ca1305", // Set your secondary color
+      },
     },
   },
   plugins: [],
-}
-
+};

@@ -12,6 +12,7 @@ import { MatButtonToggleModule } from '@angular/material/button-toggle';
 import { MatSelectModule } from '@angular/material/select';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatTooltipModule } from '@angular/material/tooltip';
+import { ClipboardModule } from '@angular/cdk/clipboard';
 
 @NgModule({
   declarations: [],
@@ -29,6 +30,7 @@ import { MatTooltipModule } from '@angular/material/tooltip';
     MatSelectModule,
     MatFormFieldModule,
     MatTooltipModule,
+    ClipboardModule,
   ],
   exports: [
     CommonModule,
@@ -44,6 +46,7 @@ import { MatTooltipModule } from '@angular/material/tooltip';
     MatSelectModule,
     MatFormFieldModule,
     MatTooltipModule,
+    ClipboardModule,
   ],
 })
 export class MaterialModule {}

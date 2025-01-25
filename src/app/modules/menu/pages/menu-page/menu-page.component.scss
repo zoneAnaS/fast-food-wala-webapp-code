@@ -26,12 +26,34 @@ mat-button-toggle-group {
 // .drop-down-container {
 //   width: 600;
 // }
+
+.r-custom-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Ensures the text and icon are spaced apart */
+  gap: 8px; /* Adds spacing between the text and icon */
+}
+
+.r-text {
+  order: 1; /* Ensures text comes first */
+}
+
+.r-icon {
+  order: 2; /* Ensures icon comes after the text */
+  margin-left: 5px !important;
+}
 .pagination-container {
   gap: 20px;
   button {
-    background-color: #f28300;
+    mat-icon {
+      color: white;
+    }
+    background-color: #ca1305;
     &:disabled {
-      background-color: #f2810083;
+      background-color: #545454;
+      mat-icon {
+        color: white;
+      }
     }
   }
 }
@@ -48,7 +70,7 @@ mat-button-toggle-group {
     cursor: pointer;
   }
   .currentPage {
-    background-color: #f28300;
+    background-color: #ca1305;
   }
 }
 ::ng-deep {
@@ -57,7 +79,7 @@ mat-button-toggle-group {
   }
   .mdc-text-field--filled:not(.mdc-text-field--disabled)
     .mdc-text-field__input {
-    caret-color: #f28300 !important;
+    caret-color: #ca1305 !important;
     color: whitesmoke !important;
   }
   .mdc-text-field--filled:not(.mdc-text-field--disabled) {
@@ -65,18 +87,18 @@ mat-button-toggle-group {
   }
   .mdc-text-field--filled:not(.mdc-text-field--disabled)
     .mdc-line-ripple::before {
-    border-bottom-color: #f28300 !important;
+    border-bottom-color: #ca1305 !important;
   }
   .mdc-text-field--filled:not(.mdc-text-field--disabled)
     .mdc-line-ripple::after {
-    border-bottom-color: #f28300 !important;
+    border-bottom-color: #ca1305 !important;
   }
   .mat-pseudo-checkbox-full.mat-pseudo-checkbox-checked,
   .mat-pseudo-checkbox-full.mat-pseudo-checkbox-indeterminate {
-    background-color: #f28300 !important;
+    background-color: #ca1305 !important;
   }
   mat-button-toggle.mat-button-toggle-checked {
-    background-color: #f28300 !important;
+    background-color: #ca1305 !important;
   }
   .mat-mdc-option .mdc-list-item__primary-text {
     color: #0b0802 !important;
@@ -84,11 +106,11 @@ mat-button-toggle-group {
 }
 .category-text {
   font-size: 20px;
-  color: #f28300;
+  color: #ca1305;
   font-weight: 600;
 }
 .category-container {
-  border-bottom: 1px solid #f28300;
+  border-bottom: 1px solid #ca1305;
   padding: 10px;
   border-radius: 5px;
   // width: 100%;
@@ -110,7 +132,7 @@ mat-button-toggle-group {
   flex-direction: column;
   .img {
     width: 100%;
-    height: 50%;
+    aspect-ratio: 1;
     align-self: center;
     background-color: rgb(41, 41, 41);
     border-radius: 5px;
@@ -146,10 +168,10 @@ mat-button-toggle-group {
   button {
     background-color: #0b0802;
     border-radius: 5px;
-    border: 1px solid #f28300;
+    border: 1px solid #ca1305;
     height: 30px;
     mat-icon {
-      color: #f28300;
+      color: #ca1305;
     }
   }
 }
@@ -164,10 +186,10 @@ mat-button-toggle-group {
 }
 
 .reset-button {
-  background-color: #f28300 !important;
+  background-color: #ca1305 !important;
 }
 .menu-container {
-  border: 1px solid #f28300;
+  border: 1px solid #545454;
   padding: 10px;
   width: 90%;
   min-height: 400px;

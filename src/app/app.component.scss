@@ -1,0 +1,31 @@
+.join-btn {
+  position: fixed;
+  bottom: 10px;
+  right: 50px;
+  z-index: 1000;
+  background-color: #25d366 !important;
+  icon {
+    font-size: x-large !important;
+  }
+  animation: normal 1s buttonAppear;
+}
+@keyframes buttonAppear {
+  0% {
+    /* Button is hidden for the first 25 seconds */
+    display: none;
+    opacity: 0;
+    transform: translateY(60%);
+  }
+  100% {
+    /* Hide the button after 5 seconds */
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+
+@media (max-width: 800px) {
+  .join-btn {
+    bottom: 50px;
+    right: 20px;
+  }
+}

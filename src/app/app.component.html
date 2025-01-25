@@ -1,2 +1,14 @@
 <app-header></app-header>
 <router-outlet></router-outlet>
+<app-footer></app-footer>
+
+<a
+  href="https://wa.me/7304878733?text=Save%20our%20contact%20%26%20watch%20WhatsApp%20status%20for%20best%20deals%20%F0%9F%A4%9D"
+  mat-raised-button
+  class="join-btn"
+  target="_blank"
+  *ngIf="joinUsTextVisible"
+>
+  <i class="fa-brands fa-whatsapp fa-xl icon"></i>
+  <span class="ml-[10px] button-text animate-text">Join Us</span>
+</a>

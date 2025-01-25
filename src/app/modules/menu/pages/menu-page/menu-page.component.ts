@@ -8,7 +8,7 @@ import { MenuIngredientsComponent } from '../../components/menu-ingredients/menu
 
 @Component({
   selector: 'app-menu-page',
-  imports: [MaterialModule, MenuIngredientsComponent],
+  imports: [MaterialModule],
   templateUrl: './menu-page.component.html',
   styleUrl: './menu-page.component.scss',
 })
@@ -26,17 +26,23 @@ export class MenuPageComponent implements OnInit {
   totalpage: number = 1;
   pagesOptions: number[] = [1, 2, 3];
   currentSelections: string[] = [];
+  fillerText = 'Loading Menu...';
+
+  menuUrl =
+    'https://api.jsonsilo.com/public/15956c4d-a045-453a-9e72-2f5e76c0332e';
 
   constructor(private http: HttpClient, public dialog: MatDialog) {}
+
   ngOnInit(): void {
     const navigationState = window.history.state;
     if (navigationState && navigationState.message) {
       this.searchQuery = navigationState.message;
     }
-    this.http.get('assets/files/menu.json').subscribe((data: any) => {
+    this.http.get(this.menuUrl).subscribe((data: any) => {
       this.menuOrginal = data;
       this.setCategoryOptions();
       this.filterMenu();
+      this.fillerText = 'Item not found';
     });
 
     this.searchQuerySubject.pipe(debounceTime(300)).subscribe((result) => {

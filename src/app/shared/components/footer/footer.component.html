@@ -1,1 +1,56 @@
-<div class="footer-section"></div>
+<footer class="footer-container">
+  <!-- Owner Names -->
+  <div>
+    <h1 class="text-lg font-semibold text-left">Owners:</h1>
+    <p class="text-lg font-semibold text-left">Fehed Shaikh & Faisal Shaikh</p>
+  </div>
+
+  <!-- Instagram Link -->
+  <div class="social-links flex flex-wrap gap-5 mt-[20px] justify-center">
+    <div
+      class="link-contianer flex gap-1 h-[20px] justify-center items-center"
+      (click)="copyToClipboard(phoneNumber, 'Phone Number')"
+    >
+      <i class="fa-brands fa-whatsapp text-lg"></i>
+      <span id="contact-number">{{ phoneNumber }}</span>
+    </div>
+    <div
+      class="link-contianer flex gap-1 h-[20px] justify-center items-center"
+      (click)="copyToClipboard(email, 'Email')"
+    >
+      <i class="fa-solid fa-envelope"></i>
+      <span id="contact-email">{{ email }}</span>
+    </div>
+    <a
+      href="https://www.instagram.com/fastfood.wala"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="link-contianer flex gap-1 h-[20px] justify-center items-center"
+    >
+      <i class="fa-brands fa-instagram"></i> fastfood.wala
+    </a>
+    <a
+      href="https://www.swiggy.com/city/mumbai/fast-food-wala-m-h-b-colony-malad-kan-west-rest949307"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="link-contianer flex gap-1 h-[20px] justify-center items-center"
+    >
+      <i class="fa-solid fa-bowl-food"></i> Swiggy
+    </a>
+    <a
+      href=""
+      target="_blank"
+      rel="noopener noreferrer"
+      class="link-contianer flex gap-1 h-[20px] justify-center items-center"
+    >
+      <i class="fa-solid fa-bowl-food"></i> Zomato
+    </a>
+  </div>
+
+  <!-- Year Display -->
+  <div>
+    <p class="text-sm text-center">
+      &copy; 2024 - {{ currentYear }}. All rights reserved.
+    </p>
+  </div>
+</footer>

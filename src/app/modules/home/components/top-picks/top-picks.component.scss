@@ -25,11 +25,11 @@
   align-items: center;
   border-radius: 10px;
   text-align: center;
-  border: 1px solid #f28300;
+  border: 1px solid #ca1305;
   .img-container {
     width: 200px;
     height: 200px;
-    border: 2px solid #f28300;
+    border: 2px solid #ca1305;
     border-radius: 32% 68% 57% 43% / 49% 46% 54% 51%;
     overflow: hidden;
     margin-bottom: 20px;
@@ -50,10 +50,10 @@
 .menu-button {
   align-self: flex-end;
   background-color: #0b0802 !important;
-  border: 1px solid #f28300;
+  border: 1px solid #ca1305;
   border-radius: 5px !important;
   mat-icon {
-    color: #f28300;
+    color: #ca1305;
   }
 }
 @media (max-width: 900px) {

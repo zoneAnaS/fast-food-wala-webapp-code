@@ -27,14 +27,14 @@ body {
 
 /* Scrollbar thumb */
 ::-webkit-scrollbar-thumb {
-  background: #f28300; /* Thumb color */
+  background: #ca1305; /* Thumb color */
   border-radius: 2.5px; /* Rounded corners */
 }
 
 /* Scrollbar thumb on hover */
-::-webkit-scrollbar-thumb:hover {
-  background: #a45802; /* Darker shade on hover */
-}
+// ::-webkit-scrollbar-thumb:hover {
+//   background: #a45802; /* Darker shade on hover */
+// }
 
 /* Scrollbar track (background) */
 ::-webkit-scrollbar-track {
