@@ -18,6 +18,9 @@
 .text-gold {
   color: gold !important;
 }
+.ht {
+  font-size: 50px !important;
+}
 
 .filler-text {
   width: 500px;
@@ -39,4 +42,10 @@
   align-items: center;
   background: #ca1305;
   border-radius: 50%;
+}
+
+@media (max-width: 800px) {
+  .ht {
+    font-size: 30px !important;
+  }
 }

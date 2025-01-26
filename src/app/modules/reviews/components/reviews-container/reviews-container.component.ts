@@ -11,6 +11,14 @@ export class ReviewsContainerComponent implements OnInit {
   responsiveOptions: any[] | undefined;
   reviews = [
     {
+      name: 'Anas Shaikh',
+      reviewHead: 'A Flavorful Feast at Fast Food Wala, Malvani!',
+      reviewText:
+        'Had a great time at Fast Food Wala in Malvani! The FFW 3X Secret Burger Overloaded was packed with flavor, and the Chicken Chilly Garlic Noodles were perfectly spicy. A must-try for anyone craving tasty fast food! Highly recommend!',
+      rating: 5,
+      imgUrl: '',
+    },
+    {
       name: 'Md Abdul',
       reviewHead: 'Amazing Service!',
       reviewText:
