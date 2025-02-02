@@ -28,8 +28,7 @@ export class MenuPageComponent implements OnInit {
   currentSelections: string[] = [];
   fillerText = 'Loading Menu...';
 
-  menuUrl =
-    'https://api.jsonsilo.com/public/15956c4d-a045-453a-9e72-2f5e76c0332e';
+  menuUrl = 'assets/files/menu.json';
 
   constructor(private http: HttpClient, public dialog: MatDialog) {}
 
