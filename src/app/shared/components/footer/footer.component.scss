@@ -22,6 +22,18 @@
 .social-links {
   margin-bottom: 20px;
 }
+.owner-container {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  .owner-name {
+    font-size: medium;
+    font-weight: 600;
+    .designation {
+      font-size: smaller;
+    }
+  }
+}
 
 @media (max-width: 600px) {
   .social-links {
@@ -30,5 +42,8 @@
     .link-contianer {
       justify-content: flex-start;
     }
+  }
+  .owner-container {
+    justify-content: space-between;
   }
 }
